@@ -1,12 +1,26 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <script src="./game.js"></script>
-    <title>Rock Paper Scissors</title>
-  </head>
-  <body>
-    <p>Hello there, welcome to Rock, Paper, Scissors!</p>
-  </body>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script src="./game.js" defer></script>
+  <link rel="stylesheet" href="./styles.css">
+  <title>Rock Paper Scissors</title>
+</head>
+
+<body>
+  <h1>Rock, Paper, Scissors!</h1>
+  <p>The classic game of Rock, Paper, Scissors!</p>
+  <p>First to 5 wins!</p>
+  <p>Press start to begin!</p>
+  <div id="buttons">
+    <button id="start">Start Game</button>
+  </div>
+  <div id="results">
+    <p id="scores"></p>
+    <p id="round-results"></p>
+  </div>
+</body>
+
 </html>
